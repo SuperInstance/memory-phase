@@ -1,0 +1,11 @@
+CMD: /home/caseydigennaro/fleet-handoff/data/memory-phase/paging_cliff --bytes 536870912 --variant gpu_first --reps 2 --tag hyst_post60g_512MiB
+STATUS: ok rc=0 wall=0.7s
+--- STDOUT ---
+{"tag":"hyst_post60g_512MiB","variant":"gpu_first","bytes":536870912,"n":134217728,"seed":12345,"load0":99.26,"device":"NVIDIA Thor","sm":20,"cc":"11.0","clock_khz":1048576,"mem_clock_khz":4266000,"concurrent_managed":1,"unified_addr":1,"managed_mem":1,"pageable_mem":1,"cuda_free_before":57211502592,"cuda_total":131791581184,"meminfo0":{"available_kb":56070888,"free_kb":55932356,"total_kb":128702716,"swap_free_kb":39352496,"swap_total_kb":50331640,"cached_kb":2301776},"threads_rt":4,"alloc_ms":0.07,"alloc_err":"no error","mem_after_alloc":{"available_kb":55946464,"swap_free_kb":39352496},"phases":[{"name":"gpu_write","rep":0,"ms":359.580,"gbps":1.493,"err":"no error"},{"name":"gpu_read_verify","rep":0,"ms":5.199,"gbps":103.262,"mismatches":0,"first_bad":null,"err":"no error"},{"name":"gpu_write","rep":1,"ms":6.691,"gbps":80.237,"err":"no error"},{"name":"gpu_read_verify","rep":1,"ms":5.085,"gbps":105.578,"mismatches":0,"first_bad":null,"err":"no error"}],"free_ms":31.88,"free_err":"no error","mem_after_free":{"available_kb":55933284,"swap_free_kb":39352496},"ok":true}
+
+--- STDERR ---
+[hyst_post60g_512MiB gpu_first] gpu_write rep=0 ms=359.6 gbps=1.5 err=no error
+[hyst_post60g_512MiB gpu_first] gpu_read_verify rep=0 ms=5.2 gbps=103.3 mismatches=0 err=no error
+[hyst_post60g_512MiB gpu_first] gpu_write rep=1 ms=6.7 gbps=80.2 err=no error
+[hyst_post60g_512MiB gpu_first] gpu_read_verify rep=1 ms=5.1 gbps=105.6 mismatches=0 err=no error
+

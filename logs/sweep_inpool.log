@@ -1,0 +1,11 @@
+baseline: write_steady=64.67 GB/s read_steady=82.834 GB/s ok=True
+
+=== ratio 0.500 -> 26.500 GiB (28454617088 bytes) ===
+run r0p5_gpu_first  avail_before=53.02 GiB load=15.37
+  -> status=ok ok=True write_first=1.221 write_steady=83.325 read_steady=73.754 mism=0 wall=26.4s
+run r0p5_cpu_first  avail_before=52.94 GiB load=12.83
+  -> status=ok ok=True write_first=78.237 write_steady=79.477 read_steady=71.143 mism=0 wall=6.6s
+  hysteresis(r=0.50): write_steady=71.122 read_steady=97.863 ok=True
+
+=== ratio 1.000 -> 53.001 GiB (56909234176 bytes) ===
+run r1p0_gpu_first  avail_before=53.01 GiB load=12.36

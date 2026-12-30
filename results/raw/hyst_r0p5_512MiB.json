@@ -1,0 +1,82 @@
+{
+  "tag": "hyst_r0p5_512MiB",
+  "variant": "gpu_first",
+  "bytes": 536870912,
+  "n": 134217728,
+  "seed": 12345,
+  "load0": 12.36,
+  "device": "NVIDIA Thor",
+  "sm": 20,
+  "cc": "11.0",
+  "clock_khz": 1048576,
+  "mem_clock_khz": 4266000,
+  "concurrent_managed": 1,
+  "unified_addr": 1,
+  "managed_mem": 1,
+  "pageable_mem": 1,
+  "cuda_free_before": 56446713856,
+  "cuda_total": 131791581184,
+  "meminfo0": {
+    "available_kb": 55578864,
+    "free_kb": 55164808,
+    "total_kb": 128702716,
+    "swap_free_kb": 39779320,
+    "swap_total_kb": 50331640,
+    "cached_kb": 2638396
+  },
+  "threads_rt": 5,
+  "alloc_ms": 0.08,
+  "alloc_err": "no error",
+  "mem_after_alloc": {
+    "available_kb": 55483140,
+    "swap_free_kb": 39779320
+  },
+  "phases": [
+    {
+      "name": "gpu_write",
+      "rep": 0,
+      "ms": 310.953,
+      "gbps": 1.727,
+      "err": "no error"
+    },
+    {
+      "name": "gpu_read_verify",
+      "rep": 0,
+      "ms": 5.82,
+      "gbps": 92.251,
+      "mismatches": 0,
+      "first_bad": null,
+      "err": "no error"
+    },
+    {
+      "name": "gpu_write",
+      "rep": 1,
+      "ms": 7.549,
+      "gbps": 71.122,
+      "err": "no error"
+    },
+    {
+      "name": "gpu_read_verify",
+      "rep": 1,
+      "ms": 5.486,
+      "gbps": 97.863,
+      "mismatches": 0,
+      "first_bad": null,
+      "err": "no error"
+    }
+  ],
+  "free_ms": 32.31,
+  "free_err": "no error",
+  "mem_after_free": {
+    "available_kb": 55484448,
+    "swap_free_kb": 39779320
+  },
+  "ok": true,
+  "_status": "ok",
+  "_rc": "0",
+  "_wall_s": 0.6,
+  "_log": "logs/hyst_r0p5_512MiB.log",
+  "_role": "hysteresis",
+  "_ratio": "0.5",
+  "_tag_fix": null
+}

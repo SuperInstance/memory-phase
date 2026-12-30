@@ -1,0 +1,8 @@
+CMD: /home/caseydigennaro/fleet-handoff/data/memory-phase/paging_cliff --bytes 60129542144 --variant gpu_first --reps 2 --tag fine_gpu_56g
+STATUS: ok rc=3 wall=164.6s
+--- STDOUT ---
+{"tag":"fine_gpu_56g","variant":"gpu_first","bytes":60129542144,"n":15032385536,"seed":12345,"load0":23.52,"device":"NVIDIA Thor","sm":20,"cc":"11.0","clock_khz":1048576,"mem_clock_khz":4266000,"concurrent_managed":1,"unified_addr":1,"managed_mem":1,"pageable_mem":1,"cuda_free_before":57618690048,"cuda_total":131791581184,"meminfo0":{"available_kb":56182672,"free_kb":56316672,"total_kb":128702716,"swap_free_kb":39387524,"swap_total_kb":50331640,"cached_kb":2064108},"threads_rt":2,"alloc_ms":0.09,"alloc_err":"no error","mem_after_alloc":{"available_kb":56066508,"swap_free_kb":39387524},"phases":[{"name":"gpu_write","rep":0,"ms":0.000,"gbps":0.000,"err":"an illegal memory access was encountered"}],"free_ms":0.00,"free_err":"an illegal memory access was encountered","mem_after_free":{"available_kb":0,"swap_free_kb":38388564},"ok":false}
+
+--- STDERR ---
+[fine_gpu_56g gpu_first] gpu_write rep=0 ms=0.0 gbps=0.0 err=an illegal memory access was encountered
+

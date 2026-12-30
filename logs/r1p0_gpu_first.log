@@ -1,0 +1,10 @@
+CMD: /home/caseydigennaro/fleet-handoff/data/memory-phase/paging_cliff --bytes 56909234176 --variant gpu_first --reps 2 --tag r1p0_gpu_first
+STATUS: timeout rc=-9 wall=173.4s
+--- STDOUT ---
+
+--- STDERR ---
+[r1p0_gpu_first gpu_first] gpu_write rep=0 ms=141843.6 gbps=0.4 err=no error
+[r1p0_gpu_first gpu_first] gpu_read_verify rep=0 ms=1267.9 gbps=44.9 mismatches=0 err=no error
+[r1p0_gpu_first gpu_first] gpu_write rep=1 ms=17003.4 gbps=3.3 err=no error
+[r1p0_gpu_first gpu_first] gpu_read_verify rep=1 ms=1240.2 gbps=45.9 mismatches=0 err=no error
+

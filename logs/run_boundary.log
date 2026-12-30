@@ -1,0 +1,20 @@
+=== fine 50 GiB gpu_first ===
+fine_gpu_50g status=ok ok=True wall=93.1s write=7.5 GB/s read=44.8 GB/s mism=0
+=== fine 52 GiB gpu_first ===
+fine_gpu_52g status=ok ok=True wall=122.0s write=6.4 GB/s read=44.0 GB/s mism=0
+=== r=1.0 53 GiB gpu_first ===
+r1p0_gpu_first status=timeout ok=False wall=173.4s write=3.3 GB/s read=45.9 GB/s mism=0
+=== hysteresis after 53 GiB gpu_first ===
+hyst_post53g_gpu_512MiB status=ok ok=True wall=0.7s write=79.5 GB/s read=97.7 GB/s mism=0
+=== r=1.0 53 GiB cpu_first ===
+r1p0_cpu_first status=ok ok=True wall=32.8s write=6.4 GB/s read=47.3 GB/s mism=0
+=== hysteresis after 53 GiB cpu_first ===
+hyst_post53g_cpu_512MiB status=ok ok=True wall=0.7s write=74.4 GB/s read=82.3 GB/s mism=0
+=== cap 60 GiB cpu_first (r>=1.25) ===
+cap60_cpu_first status=timeout ok=False wall=376.2s write=- read=- mism=0
+=== hysteresis after 60 GiB cpu_first ===
+hyst_post60g_512MiB status=ok ok=True wall=0.7s write=80.2 GB/s read=105.6 GB/s mism=0
+=== DONE ===
+               total        used        free      shared  buff/cache   available
+Mem:             122          69          53           1           2          53
+Swap:             47          10          37

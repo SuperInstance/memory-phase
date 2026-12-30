@@ -1,0 +1,2 @@
+[gauge60 gpu_first] gpu_write rep=0 ms=0.0 gbps=0.0 err=an illegal memory access was encountered
+EXIT=124

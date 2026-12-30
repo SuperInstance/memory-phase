@@ -1,0 +1,14 @@
+CMD: /home/caseydigennaro/fleet-handoff/data/memory-phase/paging_cliff --bytes 28454617088 --variant cpu_first --reps 2 --tag r0p5_cpu_first
+STATUS: ok rc=0 wall=6.6s
+--- STDOUT ---
+{"tag":"r0p5_cpu_first","variant":"cpu_first","bytes":28454617088,"n":7113654272,"seed":12345,"load0":12.83,"device":"NVIDIA Thor","sm":20,"cc":"11.0","clock_khz":1048576,"mem_clock_khz":4266000,"concurrent_managed":1,"unified_addr":1,"managed_mem":1,"pageable_mem":1,"cuda_free_before":56383799296,"cuda_total":131791581184,"meminfo0":{"available_kb":55512388,"free_kb":55104380,"total_kb":128702716,"swap_free_kb":39777272,"swap_total_kb":50331640,"cached_kb":2632452},"threads_rt":6,"alloc_ms":0.11,"alloc_err":"no error","mem_after_alloc":{"available_kb":55416240,"swap_free_kb":39777272},"phases":[{"name":"cpu_touch","rep":0,"ms":2225.966,"gbps":12.783,"mem_available_kb":27548712},{"name":"gpu_read_verify","rep":0,"ms":400.330,"gbps":71.078,"mismatches":0,"first_bad":null,"err":"no error"},{"name":"gpu_read_verify","rep":1,"ms":399.962,"gbps":71.143,"mismatches":0,"first_bad":null,"err":"no error"},{"name":"gpu_write","rep":0,"ms":363.696,"gbps":78.237,"err":"no error"},{"name":"gpu_read_verify","rep":100,"ms":386.062,"gbps":73.705,"mismatches":0,"first_bad":null,"err":"no error"},{"name":"gpu_write","rep":1,"ms":358.023,"gbps":79.477,"err":"no error"},{"name":"gpu_read_verify","rep":101,"ms":394.136,"gbps":72.195,"mismatches":0,"first_bad":null,"err":"no error"}],"free_ms":1794.90,"free_err":"no error","mem_after_free":{"available_kb":55395456,"swap_free_kb":39778040},"ok":true}
+
+--- STDERR ---
+[r0p5_cpu_first cpu_first] cpu_touch ms=2226.0 gbps=12.8
+[r0p5_cpu_first cpu_first] gpu_read_verify rep=0 ms=400.3 gbps=71.1 mismatches=0 err=no error
+[r0p5_cpu_first cpu_first] gpu_read_verify rep=1 ms=400.0 gbps=71.1 mismatches=0 err=no error
+[r0p5_cpu_first cpu_first] gpu_write rep=0 ms=363.7 gbps=78.2 err=no error
+[r0p5_cpu_first cpu_first] gpu_read_verify rep=100 ms=386.1 gbps=73.7 mismatches=0 err=no error
+[r0p5_cpu_first cpu_first] gpu_write rep=1 ms=358.0 gbps=79.5 err=no error
+[r0p5_cpu_first cpu_first] gpu_read_verify rep=101 ms=394.1 gbps=72.2 mismatches=0 err=no error
+

@@ -1,0 +1,5 @@
+[gauge48 gpu_first] gpu_write rep=0 ms=77783.9 gbps=0.7 err=no error
+[gauge48 gpu_first] gpu_read_verify rep=0 ms=1106.3 gbps=46.6 mismatches=0 err=no error
+[gauge48 gpu_first] gpu_write rep=1 ms=5850.5 gbps=8.8 err=no error
+[gauge48 gpu_first] gpu_read_verify rep=1 ms=1109.9 gbps=46.4 mismatches=0 err=no error
+EXIT=0

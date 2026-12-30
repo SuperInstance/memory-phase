@@ -1,0 +1,4 @@
+fine_gpu_40g status=ok ok=True wall=58.9s write=67.2 GB/s read=59.8 GB/s mism=0
+fine_gpu_56g status=ok ok=False wall=164.6s write=0.0 GB/s read=- mism=0
+hyst_post56g_512MiB status=ok ok=True wall=0.9s write=77.3 GB/s read=103.9 GB/s mism=0
+EXIT=0

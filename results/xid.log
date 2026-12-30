@@ -1,0 +1,4 @@
+Dec 29 22:16:40 thor kernel: NVRM: Xid (PCI:0000:01:00): 109, pid=196594, name=paging_cliff, channel 0x00000017, errorString CTX SWITCH TIMEOUT, Info 0xbc009
+Dec 29 22:16:40 thor kernel: NVRM: Xid (PCI:0000:01:00): 31, pid=196594, name=paging_cliff, channel 0x0000001d, intr 00000000. MMU Fault: ENGINE GRAPHICS GPC0 GPCCLIENT_T1_2 faulted @ 0xfff9_b1e81000. Fault is of type FAULT_PTE ACCESS_TYPE_VIRT_WRITE
+Dec 29 22:42:56 thor kernel: NVRM: Xid (PCI:0000:01:00): 109, pid=205975, name=paging_cliff, channel 0x00000017, errorString CTX SWITCH TIMEOUT, Info 0x3c009
+Dec 29 22:42:57 thor kernel: NVRM: Xid (PCI:0000:01:00): 31, pid=205975, name=paging_cliff, channel 0x0000001d, intr 00000000. MMU Fault: ENGINE GRAPHICS GPC0 GPCCLIENT_T1_5 faulted @ 0xfffc_5ae83000. Fault is of type FAULT_PTE ACCESS_TYPE_VIRT_WRITE

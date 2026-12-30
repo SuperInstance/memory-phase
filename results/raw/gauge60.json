@@ -1,0 +1,55 @@
+{
+  "tag": "gauge60",
+  "variant": "gpu_first",
+  "bytes": 64424509440,
+  "n": 16106127360,
+  "seed": 12345,
+  "load0": 8.45,
+  "device": "NVIDIA Thor",
+  "sm": 20,
+  "cc": "11.0",
+  "clock_khz": 1048576,
+  "mem_clock_khz": 4266000,
+  "concurrent_managed": 1,
+  "unified_addr": 1,
+  "managed_mem": 1,
+  "pageable_mem": 1,
+  "cuda_free_before": 37028548608,
+  "cuda_total": 131791581184,
+  "meminfo0": {
+    "available_kb": 50133884,
+    "free_kb": 33095948,
+    "total_kb": 128702716,
+    "swap_free_kb": 48529656,
+    "swap_total_kb": 50331640,
+    "cached_kb": 14550824
+  },
+  "threads_rt": 6,
+  "alloc_ms": 0.11,
+  "alloc_err": "no error",
+  "mem_after_alloc": {
+    "available_kb": 49984416,
+    "swap_free_kb": 48529656
+  },
+  "phases": [
+    {
+      "name": "gpu_write",
+      "rep": 0,
+      "ms": 0.0,
+      "gbps": 0.0,
+      "err": "an illegal memory access was encountered"
+    }
+  ],
+  "free_ms": 0.0,
+  "free_err": "an illegal memory access was encountered",
+  "mem_after_free": {
+    "available_kb": 0,
+    "swap_free_kb": 38675448
+  },
+  "ok": false,
+  "_status": "gpu_fault",
+  "_rc": "124",
+  "_role": "sweep",
+  "_ratio": "1.13",
+  "_log": "logs/gauge60.out"
+}
