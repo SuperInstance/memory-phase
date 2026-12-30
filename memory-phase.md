@@ -277,4 +277,5 @@ Raw JSON for each run is in `results/raw/`; the full logs are in `logs/`.
   `run_sweep.py`, `run_boundary.sh`, `ingest_legacy.py`.
 - Data: `results/results.csv`, `results/results.json`, `results/table.md`, `results/raw/*.json`,
   `results/xid.log`, `logs/*.log`.
-- Published repo: `SuperInstance/memory-phase` (code + this report + results).
+- Published repo: <https://github.com/SuperInstance/memory-phase> — public, `main` @ `da9d94e`
+  (code + this report + results + raw logs).
